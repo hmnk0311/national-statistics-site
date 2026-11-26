@@ -1,7 +1,8 @@
 # Japan in Figures — 123.80 million people, ¥609.5 trillion GDP, 29.3% aged 65+, all 47 prefectures searchable
 
-[![Competition](https://make.fun/api/competitions/best-national-statistics-site-20261126-0539/badge.svg)](https://make.fun/c/best-national-statistics-site-20261126-0539)
-[![Entrant](https://make.fun/api/users/ou/badge.svg)](https://make.fun/c/best-national-statistics-site-20261126-0539)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/hmnk0311/national-statistics-site/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/hmnk0311/national-statistics-site/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
 A national statistics site for Japan, built as plain static files that run offline in a desktop or phone browser — no build step, no network requests, no JavaScript libraries.
 
