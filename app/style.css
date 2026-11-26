@@ -1,0 +1,151 @@
+/* Japan in Figures: a vermilion-and-ink editorial style, system fonts only, no webfonts. */
+
+:root {
+  --ink: #1d2733;
+  --muted: #5b6a7a;
+  --paper: #faf7f1;
+  --panel: #ffffff;
+  --line: #ddd5c6;
+  --accent: #b03a2e;
+  --blue: #2456a6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.6rem 1.6rem;
+  padding: 0.9rem 1.2rem;
+  background: var(--ink);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+.brand {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  font-size: 1.25rem;
+}
+.brand span { color: #e8a09a; }
+
+.site-header nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; }
+.nav-link { color: #cfd8e3; text-decoration: none; font-size: 0.95rem; padding: 0.15rem 0; }
+.nav-link:hover { color: #fff; }
+.nav-link.active { color: #fff; border-bottom: 3px solid var(--accent); }
+
+main { max-width: 1020px; margin: 0 auto; padding: 1.2rem 1rem 2.5rem; }
+
+.hero h1 { font-size: 1.9rem; line-height: 1.25; margin: 0.4rem 0 0.6rem; }
+.kicker { color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; margin: 0; }
+.lede { font-size: 1.06rem; color: #33404e; max-width: 46rem; }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: 8px;
+  padding: 0.85rem 0.95rem;
+  text-decoration: none;
+  color: var(--ink);
+}
+.stat-card:hover { border-color: var(--accent); }
+.stat-label { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.stat-value { font-size: 1.65rem; font-weight: 800; line-height: 1.15; }
+.stat-detail { font-size: 0.9rem; }
+.stat-source { font-size: 0.74rem; color: var(--muted); margin-top: auto; }
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.1rem 1.2rem;
+  margin: 1.1rem 0;
+}
+.panel h2 { margin: 0 0 0.7rem; font-size: 1.25rem; }
+.panel h3 { margin: 0 0 0.2rem; }
+
+.chart { width: 100%; height: auto; display: block; }
+.tick { font-size: 13px; fill: var(--muted); }
+.bar-label { font-size: 14.5px; fill: var(--ink); }
+.bar-value { font-size: 14.5px; font-weight: 700; fill: var(--ink); }
+
+.share-row { display: flex; align-items: center; gap: 0.7rem; margin: 0.45rem 0; }
+.share-name { flex: 0 0 11.5rem; font-size: 0.92rem; }
+.share-track { flex: 1; background: #efe9dc; border-radius: 4px; height: 18px; overflow: hidden; }
+.share-fill { display: block; height: 100%; border-radius: 4px; }
+.share-fill.pop { background: var(--blue); }
+.share-fill.land { background: #9a6a0a; }
+.chart-last { font-size: 15px; font-weight: 800; }
+.donut { width: 220px; max-width: 60vw; height: auto; }
+.donut-centre { font-size: 20px; font-weight: 800; fill: var(--ink); }
+.donut-wrap { display: flex; flex-wrap: wrap; gap: 1.2rem; align-items: center; }
+.legend-row { margin: 0.35rem 0; }
+.swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 0.5rem; }
+
+.caption { color: var(--muted); font-size: 0.86rem; }
+.muted { color: var(--muted); font-size: 0.85rem; }
+.notes { padding-left: 1.2rem; }
+.notes li { margin: 0.35rem 0; }
+
+.fact-table { width: 100%; border-collapse: collapse; }
+.fact-table th { text-align: left; padding: 0.5rem 0.6rem 0.5rem 0; width: 42%; vertical-align: top; font-weight: 600; }
+.fact-table td { padding: 0.5rem 0; border-bottom: 1px solid #eee7da; }
+.fact-table tr:last-child td { border-bottom: none; }
+
+.controls { display: flex; flex-wrap: wrap; gap: 0.8rem 1.4rem; margin-bottom: 0.4rem; }
+.controls label { font-weight: 600; font-size: 0.92rem; }
+.controls input, .controls select {
+  margin-left: 0.4rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+  font: inherit;
+  background: #fff;
+}
+
+.table-scroll { overflow-x: auto; }
+.pref-table { width: 100%; border-collapse: collapse; min-width: 620px; }
+.pref-table th, .pref-table td { padding: 0.42rem 0.55rem; border-bottom: 1px solid #eee7da; text-align: left; }
+.pref-table thead th { border-bottom: 2px solid var(--ink); }
+.pref-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.pref-table tbody tr:hover { background: #f6f1e7; }
+
+.source-item { border-bottom: 1px solid #eee7da; padding: 0.7rem 0; }
+.source-item:last-of-type { border-bottom: none; }
+.source-item p { margin: 0.15rem 0; }
+
+.site-footer { border-top: 1px solid var(--line); padding: 1rem 1.2rem 2rem; color: var(--muted); font-size: 0.88rem; }
+.site-footer a { color: var(--blue); }
+
+@media (max-width: 640px) {
+  .hero h1 { font-size: 1.45rem; }
+  .stat-value { font-size: 1.4rem; }
+  .panel { padding: 0.9rem 0.8rem; overflow-x: auto; }
+  .chart { min-width: 500px; }
+  .site-header { position: static; }
+  .share-name { flex-basis: 8.2rem; font-size: 0.84rem; }
+}
